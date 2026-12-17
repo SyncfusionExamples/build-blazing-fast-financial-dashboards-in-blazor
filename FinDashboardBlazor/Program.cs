@@ -1,3 +1,4 @@
+using FinDashboardBlazor.Data;
 using FinDashboardBlazor.Components;
 using FinDashboardBlazor.Services;
 using Syncfusion.Blazor;
@@ -7,6 +8,7 @@ var builder = WebApplication.CreateBuilder(args);
 // Add services to the container.
 builder.Services.AddRazorComponents()
     .AddInteractiveServerComponents();
+builder.Services.AddSingleton<WeatherForecastService>();
 builder.Services.AddSingleton<FinancialDataService>();
 builder.Services.AddSyncfusionBlazor();
 
@@ -21,7 +23,7 @@ if (!app.Environment.IsDevelopment())
 }
 
 app.UseHttpsRedirection();
-
+app.UseStaticFiles();
 
 app.UseAntiforgery();
 
