@@ -1,4 +1,4 @@
-# SimpleFinancialDashboard
+# Build Blazing-Fast Financial Dashboards in Blazor
 
 ## Project Overview
 This sample demonstrates how to build a financial analytics dashboard using the Syncfusion [Blazor Dashboard Layout](https://www.syncfusion.com/blazor-components/blazor-dashboard) component. It presents income, expenses, net profit, and transaction metrics, with financial analysis through an interactive pivot table, regional and departmental charts, and transaction records generated from sample data.
@@ -7,7 +7,7 @@ This sample demonstrates how to build a financial analytics dashboard using the 
 - Displays key metrics for total income, total expenses, net profit, and transactions.
 - Analyzes financial data by department, category, transaction type, year, and quarter.
 - Visualizes regional income and expenses and department totals with charts.
-- Shows transaction records in a filterable, sortable, pageable data grid with Excel and PDF export.
+- Shows transaction records in a filterable, sortable, and pageable data grid.
 - Uses Syncfusion Blazor Dashboard Layout, Pivot Table, Cards, Charts, and Grid components.
 
 ## Prerequisites
@@ -20,17 +20,17 @@ Ensure the following requirements are met before running this project:
 ### Clone the Repository
 Clone the repository and navigate to the project directory:
 ```bash
-git clone https://github.com/SyncfusionExamples/blazor-financial-dashboard-syncfusion.git
-cd blazor-financial-dashboard-syncfusion
+git clone https://github.com/SyncfusionExamples/build-blazing-fast-financial-dashboards-in-blazor.git
+cd build-blazing-fast-financial-dashboards-in-blazor
 ```
 
 ### Run the Application
 **Visual Studio 2026**
 
 1. Open the cloned repository folder.
-2. Open the project file: `SimpleFinancialDashboard.csproj`.
-3. Restore the NuGet packages and build the project.
-4. Set `SimpleFinancialDashboard` as the startup project.
+2. Open the solution file: `FinDashboardBlazor.sln`.
+3. Restore the NuGet packages and build the solution.
+4. Set `FinDashboardBlazor` as the startup project.
 5. Run the application using `F5` or `Ctrl+F5`.
 6. Open the application URL displayed by Visual Studio.
 
@@ -38,19 +38,25 @@ cd blazor-financial-dashboard-syncfusion
 
 1. Open the cloned repository folder in Visual Studio Code.
 2. Open the integrated terminal.
-3. Restore the NuGet packages:
+3. Navigate to the project directory:
+
+```bash
+cd FinDashboardBlazor
+```
+
+4. Restore the NuGet packages:
 
 ```bash
 dotnet restore
 ```
 
-4. Run the project:
+5. Run the project:
 
 ```bash
 dotnet run
 ```
 
-5. Open the local URL displayed in the terminal.
+6. Open the local URL displayed in the terminal.
 
 ## Support and Feedback
 - For general product questions, visit the [Syncfusion Community Forum](https://www.syncfusion.com/forums) or [Syncfusion Support](https://www.syncfusion.com/support).
